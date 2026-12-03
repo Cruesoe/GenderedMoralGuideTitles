@@ -8,6 +8,6 @@ public static class Startup
 {
     static Startup()
     {
-        new Harmony("cruesoe.genderedmoralguidetitles").PatchAll();
+        new Harmony("cruesoe.genderedmoralguidetitles").PatchAll(typeof(Startup).Assembly);
     }
 }
