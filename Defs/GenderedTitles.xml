@@ -70,8 +70,6 @@
     <female>alima</female>
   </GenderedMoralGuideTitles.GenderedTitleDef>
 
-  <!-- Extra vanilla coverage and Ideology-style religious titles. -->
-
   <GenderedMoralGuideTitles.GenderedTitleDef>
     <defName>GMGT_Chaplain</defName>
     <male>chaplain</male>
